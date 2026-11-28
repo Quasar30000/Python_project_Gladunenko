@@ -1,0 +1,37 @@
+a = input("введите первое число: e65")
+op = input("введите операцию(+, -, *, /): ")
+b = input("введите второе число: ")
+
+while type(a) != int:
+    try:
+        a = int(a)
+    except ValueError:
+        print("число не число")
+        a = input("введите первое число")
+
+while op != "+" and op != "-" and op != "*" and op != "/":
+    print("неправильная операция")
+    op = input("введите операцию(+, -, *, /): ")
+
+while type(b) != int:
+    try:
+        b = int(b)
+    except ValueError:
+        print("число не число")
+        b = input("введите второе число")
+
+if op == "+":
+    a += b
+    print(a)
+
+if op == "-":
+    a -= b
+    print(a)
+
+if op == "*":
+    a *= b
+    print(a)
+
+if op == "/":
+    a /= b
+    print(a)
