@@ -16,7 +16,7 @@ while type(b) != int:
         print("число не число")
         b = input("введите число б: ")
 
-if a / 2 == a // 2 or b / 2 == b // 2:
+if a % 2 == 0 or b % 2 == 0:
     print("true")
 else:
     print("false")
