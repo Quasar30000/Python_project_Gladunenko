@@ -29,16 +29,16 @@ if op == "/" and b == 0:
 
 if op == "+":
     a += b
-    print(a)
+    print(f"ответ: {a}")
 
 if op == "-":
     a -= b
-    print(a)
+    print(f"ответ: {a}")
 
 if op == "*":
     a *= b
-    print(a)
+    print(f"ответ: {a}")
 
 if op == "/":
     a /= b
-    print(a)
+    print(f"ответ: {a}")
