@@ -22,6 +22,11 @@ while type(b) != int:
         print("число не число")
         b = input("введите второе число")
 
+if op == "/" and b == 0:
+    print("на ноль делить нельзя")
+    exit()
+
+
 if op == "+":
     a += b
     print(a)
