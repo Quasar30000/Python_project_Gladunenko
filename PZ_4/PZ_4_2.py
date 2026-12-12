@@ -3,7 +3,7 @@ n = input("введите число: ")
 while n != int():
   try:
     n = int(n)
-  except Value error:
+  except ValueError:
   print("число не число")
   n = input("введите число: ")
 
