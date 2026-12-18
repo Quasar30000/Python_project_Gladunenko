@@ -8,6 +8,14 @@ def InvertDigits(K):
         K //= 10
     return result
 
-for i in range(1, 6):
-    k = int(input(f"Введите число {i}: "))
-    print(f"InvertDigits({k}) = {InvertDigits(k)}")
+
+k = input("Введите число: ")
+
+while type(k) != int:
+    try:
+        k = int(k)
+    except ValueError:
+        print("число не число")
+        k = input("Введите число: ")
+
+print(f"InvertDigits({k}) = {InvertDigits(k)}")
